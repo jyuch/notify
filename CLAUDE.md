@@ -9,9 +9,15 @@ Windows toast notification CLI tool written in Rust. Takes a message (and option
 ## Build Commands
 
 - **Build:** `cargo build`
+- **Release build:** `cargo build --release`
 - **Run:** `cargo run -- -m "message"` or `cargo run -- -t "title" -m "message"`
 - **Check (no codegen):** `cargo check`
 - **Test:** `cargo test`
+
+## Build Configuration
+
+- Static CRT linking is enabled for MSVC targets via `.cargo/config.toml`
+- Release profile uses LTO, single codegen unit, and symbol stripping for minimal binary size
 
 ## Key Dependencies
 
